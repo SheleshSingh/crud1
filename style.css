@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #e49b9b;
+  color: #ffffff;
+}
+.container {
+  width: fit-content;
+  margin: auto;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.inputContainer {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+.inputContainer input {
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+.inputContainer button {
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.todo {
+  border: 1px solid black;
+  padding: 10px 15px;
+  display: flex;
+  margin-bottom: 10px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.todo h2 {
+  margin-bottom: 5px;
+}
+
+.todoContainer button {
+  padding: 5px 5px;
+  border-radius: 5px;
+}
+
+.saveBtn {
+  display: none;
+}
+
+#editValue {
+  display: none;
+  margin-bottom: 10px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
